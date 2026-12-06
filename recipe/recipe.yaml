@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.0"
+  version: "2.3.1"
 
 package:
   name: pybinny
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pybinny/pybinny-${{ version }}.tar.gz
-  sha256: b4ada45d0e76edd1dd89bb8c7b84309f5170ac9340b76b673c587bb16bd696fc
+  sha256: ae426e7d0aeedfce061e074efbf7868922ba232689dbc8bc8b33f8e7338ec647
 
 build:
   number: 0
